@@ -59,11 +59,9 @@ class DefaultFirebaseOptions {
     storageBucket: 'citimovers-346f2.firebasestorage.app',
   );
 
-  /// Replace [appId] after registering the iOS app in Firebase Console
-  /// and downloading GoogleService-Info.plist.
   static const FirebaseOptions ios = FirebaseOptions(
-    apiKey: 'AIzaSyA_BC1x1V0RJ1qbyIxURnjMblME3r2n278',
-    appId: '1:212204568146:ios:REPLACE_WITH_FIREBASE_IOS_APP_ID',
+    apiKey: 'AIzaSyBhtKyycW1OBRIBdfkCvMq40zswSRN6r_E',
+    appId: '1:212204568146:ios:706fa6507617badb76e98b',
     messagingSenderId: '212204568146',
     projectId: 'citimovers-346f2',
     authDomain: 'citimovers-346f2.firebaseapp.com',
