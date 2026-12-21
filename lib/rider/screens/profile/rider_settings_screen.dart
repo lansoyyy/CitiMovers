@@ -124,7 +124,7 @@ class _RiderSettingsScreenState extends State<RiderSettingsScreen> {
               child: Column(
                 children: [
                   _SwitchTile(
-                    icon: FontAwesomeIcons.bell,
+                    icon: FontAwesomeIcons.bell.data,
                     title: 'Push Notifications',
                     subtitle: 'Receive delivery requests and updates',
                     value: _settings?.pushNotifications ?? true,
@@ -138,7 +138,7 @@ class _RiderSettingsScreenState extends State<RiderSettingsScreen> {
                   ),
                   const Divider(height: 1),
                   _SwitchTile(
-                    icon: FontAwesomeIcons.envelope,
+                    icon: FontAwesomeIcons.envelope.data,
                     title: 'Email Notifications',
                     subtitle: 'Get updates via email',
                     value: _settings?.emailNotifications ?? false,
@@ -152,7 +152,7 @@ class _RiderSettingsScreenState extends State<RiderSettingsScreen> {
                   ),
                   const Divider(height: 1),
                   _SwitchTile(
-                    icon: FontAwesomeIcons.message,
+                    icon: FontAwesomeIcons.message.data,
                     title: 'SMS Notifications',
                     subtitle: 'Receive SMS for important updates',
                     value: _settings?.smsNotifications ?? true,
@@ -188,7 +188,7 @@ class _RiderSettingsScreenState extends State<RiderSettingsScreen> {
               child: Column(
                 children: [
                   _SwitchTile(
-                    icon: FontAwesomeIcons.volumeHigh,
+                    icon: FontAwesomeIcons.volumeHigh.data,
                     title: 'Sound Effects',
                     subtitle: 'Play sounds for notifications',
                     value: _settings?.soundEffects ?? true,
@@ -201,7 +201,7 @@ class _RiderSettingsScreenState extends State<RiderSettingsScreen> {
                   ),
                   const Divider(height: 1),
                   _SwitchTile(
-                    icon: FontAwesomeIcons.mobile,
+                    icon: FontAwesomeIcons.mobile.data,
                     title: 'Vibration',
                     subtitle: 'Vibrate for notifications',
                     value: _settings?.vibration ?? true,
@@ -214,14 +214,14 @@ class _RiderSettingsScreenState extends State<RiderSettingsScreen> {
                   ),
                   const Divider(height: 1),
                   _SelectTile(
-                    icon: FontAwesomeIcons.language,
+                    icon: FontAwesomeIcons.language.data,
                     title: 'Language',
                     value: _settings?.language ?? 'English',
                     onTap: () => _showLanguageDialog(),
                   ),
                   const Divider(height: 1),
                   _SelectTile(
-                    icon: FontAwesomeIcons.palette,
+                    icon: FontAwesomeIcons.palette.data,
                     title: 'Theme',
                     value: _settings?.theme ?? 'Light',
                     onTap: () => _showThemeDialog(),
@@ -250,7 +250,7 @@ class _RiderSettingsScreenState extends State<RiderSettingsScreen> {
               child: Column(
                 children: [
                   _SwitchTile(
-                    icon: FontAwesomeIcons.locationDot,
+                    icon: FontAwesomeIcons.locationDot.data,
                     title: 'Location Services',
                     subtitle: 'Allow app to access your location',
                     value: _settings?.locationServices ?? true,
@@ -264,7 +264,7 @@ class _RiderSettingsScreenState extends State<RiderSettingsScreen> {
                   ),
                   const Divider(height: 1),
                   _SwitchTile(
-                    icon: FontAwesomeIcons.circleCheck,
+                    icon: FontAwesomeIcons.circleCheck.data,
                     title: 'Auto-Accept Deliveries',
                     subtitle: 'Automatically accept nearby deliveries',
                     value: _settings?.autoAcceptDeliveries ?? false,
@@ -300,13 +300,13 @@ class _RiderSettingsScreenState extends State<RiderSettingsScreen> {
               child: Column(
                 children: [
                   _ActionTile(
-                    icon: FontAwesomeIcons.trashCan,
+                    icon: FontAwesomeIcons.trashCan.data,
                     title: 'Clear Cache',
                     onTap: () => _showClearCacheDialog(),
                   ),
                   const Divider(height: 1),
                   _ActionTile(
-                    icon: FontAwesomeIcons.circleXmark,
+                    icon: FontAwesomeIcons.circleXmark.data,
                     title: 'Delete Account',
                     onTap: () => _showDeleteAccountDialog(),
                     isDestructive: true,

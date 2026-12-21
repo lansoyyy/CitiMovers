@@ -1,4 +1,4 @@
-﻿import 'package:flutter/material.dart';
+import 'package:flutter/material.dart';
 import 'package:font_awesome_flutter/font_awesome_flutter.dart';
 import 'package:fl_chart/fl_chart.dart';
 import 'package:cloud_firestore/cloud_firestore.dart';
@@ -266,7 +266,7 @@ class _RiderEarningsTabState extends State<RiderEarningsTab> {
                                 children: [
                                   Expanded(
                                     child: _StatCard(
-                                      icon: FontAwesomeIcons.truck,
+                                      icon: FontAwesomeIcons.truck.data,
                                       title: 'Deliveries',
                                       value: '$_totalDeliveries',
                                       color: AppColors.primaryBlue,
@@ -275,7 +275,7 @@ class _RiderEarningsTabState extends State<RiderEarningsTab> {
                                   const SizedBox(width: 16),
                                   Expanded(
                                     child: _StatCard(
-                                      icon: FontAwesomeIcons.star,
+                                      icon: FontAwesomeIcons.star.data,
                                       title: 'Rating',
                                       value: _averageRating.toStringAsFixed(1),
                                       color: Colors.amber,
@@ -288,7 +288,7 @@ class _RiderEarningsTabState extends State<RiderEarningsTab> {
                                 children: [
                                   Expanded(
                                     child: _StatCard(
-                                      icon: FontAwesomeIcons.handHoldingDollar,
+                                      icon: FontAwesomeIcons.handHoldingDollar.data,
                                       title: 'Tips Received',
                                       value: '---',
                                       color: AppColors.success,
@@ -297,7 +297,7 @@ class _RiderEarningsTabState extends State<RiderEarningsTab> {
                                   const SizedBox(width: 16),
                                   Expanded(
                                     child: _StatCard(
-                                      icon: FontAwesomeIcons.chartLine,
+                                      icon: FontAwesomeIcons.chartLine.data,
                                       title: 'Avg Tip/Delivery',
                                       value: '---',
                                       color: AppColors.warning,
@@ -310,7 +310,7 @@ class _RiderEarningsTabState extends State<RiderEarningsTab> {
                                 children: [
                                   Expanded(
                                     child: _StatCard(
-                                      icon: FontAwesomeIcons.pesoSign,
+                                      icon: FontAwesomeIcons.pesoSign.data,
                                       title: 'Today',
                                       value: '---',
                                       color: AppColors.success,
@@ -319,7 +319,7 @@ class _RiderEarningsTabState extends State<RiderEarningsTab> {
                                   const SizedBox(width: 16),
                                   Expanded(
                                     child: _StatCard(
-                                      icon: FontAwesomeIcons.chartLine,
+                                      icon: FontAwesomeIcons.chartLine.data,
                                       title: 'Average',
                                       value: '---',
                                       color: AppColors.warning,
@@ -872,7 +872,7 @@ class _RiderEarningsTabState extends State<RiderEarningsTab> {
                 ),
                 const SizedBox(height: 12),
                 _LoadMethodCard(
-                  icon: FontAwesomeIcons.g,
+                  icon: FontAwesomeIcons.g.data,
                   title: 'GCash',
                   subtitle: 'Send to GCash number',
                   isSelected: _selectedLoadMethod == 'gcash',
@@ -880,7 +880,7 @@ class _RiderEarningsTabState extends State<RiderEarningsTab> {
                 ),
                 const SizedBox(height: 12),
                 _LoadMethodCard(
-                  icon: FontAwesomeIcons.creditCard,
+                  icon: FontAwesomeIcons.creditCard.data,
                   title: 'PayMaya',
                   subtitle: 'Send to PayMaya account',
                   isSelected: _selectedLoadMethod == 'paymaya',
@@ -888,7 +888,7 @@ class _RiderEarningsTabState extends State<RiderEarningsTab> {
                 ),
                 const SizedBox(height: 12),
                 _LoadMethodCard(
-                  icon: FontAwesomeIcons.creditCard,
+                  icon: FontAwesomeIcons.creditCard.data,
                   title: 'Debit Card',
                   subtitle: 'Transfer to debit card',
                   isSelected: _selectedLoadMethod == 'debit',
@@ -896,7 +896,7 @@ class _RiderEarningsTabState extends State<RiderEarningsTab> {
                 ),
                 const SizedBox(height: 12),
                 _LoadMethodCard(
-                  icon: FontAwesomeIcons.creditCard,
+                  icon: FontAwesomeIcons.creditCard.data,
                   title: 'Credit Card',
                   subtitle: 'Transfer to credit card',
                   isSelected: _selectedLoadMethod == 'credit',

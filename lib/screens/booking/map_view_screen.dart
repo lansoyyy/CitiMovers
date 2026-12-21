@@ -97,7 +97,7 @@ class _MapViewScreenState extends State<MapViewScreen> {
   Future<BitmapDescriptor> _getDropoffMarkerIcon() async {
     if (_dropoffMarkerIcon != null) return _dropoffMarkerIcon!;
     _dropoffMarkerIcon = await _createMarkerIcon(
-      FontAwesomeIcons.flagCheckered,
+      FontAwesomeIcons.flagCheckered.data,
       Colors.black,
       size: 78,
     );

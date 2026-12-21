@@ -733,7 +733,7 @@ class _RiderProfileTabState extends State<RiderProfileTab> {
                 child: Column(
                   children: [
                     _MenuTile(
-                      icon: FontAwesomeIcons.user,
+                      icon: FontAwesomeIcons.user.data,
                       title: 'Edit Profile',
                       onTap: () {
                         Navigator.push(
@@ -746,7 +746,7 @@ class _RiderProfileTabState extends State<RiderProfileTab> {
                       },
                     ),
                     _MenuTile(
-                      icon: FontAwesomeIcons.car,
+                      icon: FontAwesomeIcons.car.data,
                       title: 'Vehicle Details',
                       onTap: () {
                         Navigator.push(
@@ -759,7 +759,7 @@ class _RiderProfileTabState extends State<RiderProfileTab> {
                       },
                     ),
                     _MenuTile(
-                      icon: FontAwesomeIcons.locationDot,
+                      icon: FontAwesomeIcons.locationDot.data,
                       title: 'My Location',
                       onTap: () {
                         Navigator.push(
@@ -771,7 +771,7 @@ class _RiderProfileTabState extends State<RiderProfileTab> {
                       },
                     ),
                     _MenuTile(
-                      icon: FontAwesomeIcons.fileLines,
+                      icon: FontAwesomeIcons.fileLines.data,
                       title: 'Documents',
                       onTap: () {
                         Navigator.push(
@@ -783,7 +783,7 @@ class _RiderProfileTabState extends State<RiderProfileTab> {
                       },
                     ),
                     _MenuTile(
-                      icon: FontAwesomeIcons.chartColumn,
+                      icon: FontAwesomeIcons.chartColumn.data,
                       title: 'Reports',
                       onTap: () {
                         Navigator.push(
@@ -795,7 +795,7 @@ class _RiderProfileTabState extends State<RiderProfileTab> {
                       },
                     ),
                     _MenuTile(
-                      icon: FontAwesomeIcons.wallet,
+                      icon: FontAwesomeIcons.wallet.data,
                       title: 'Payment Methods',
                       onTap: () {
                         Navigator.push(
@@ -808,7 +808,7 @@ class _RiderProfileTabState extends State<RiderProfileTab> {
                       },
                     ),
                     _MenuTile(
-                      icon: FontAwesomeIcons.gear,
+                      icon: FontAwesomeIcons.gear.data,
                       title: 'Settings',
                       onTap: () {
                         Navigator.push(
@@ -820,14 +820,14 @@ class _RiderProfileTabState extends State<RiderProfileTab> {
                       },
                     ),
                     _MenuTile(
-                      icon: FontAwesomeIcons.circleQuestion,
+                      icon: FontAwesomeIcons.circleQuestion.data,
                       title: 'Help & Support',
                       onTap: () {
                         _showHelpSupportBottomSheet(context);
                       },
                     ),
                     _MenuTile(
-                      icon: FontAwesomeIcons.ticket,
+                      icon: FontAwesomeIcons.ticket.data,
                       title: 'Support Tickets',
                       onTap: () {
                         Navigator.push(
@@ -839,14 +839,14 @@ class _RiderProfileTabState extends State<RiderProfileTab> {
                       },
                     ),
                     _MenuTile(
-                      icon: FontAwesomeIcons.shield,
+                      icon: FontAwesomeIcons.shield.data,
                       title: 'Privacy Policy',
                       onTap: () {
                         _showPrivacyPolicyBottomSheet(context);
                       },
                     ),
                     _MenuTile(
-                      icon: FontAwesomeIcons.rightFromBracket,
+                      icon: FontAwesomeIcons.rightFromBracket.data,
                       title: 'Logout',
                       onTap: _handleLogout,
                       isDestructive: true,
@@ -1047,7 +1047,7 @@ class HelpSupportBottomSheet extends StatelessWidget {
                     gradient: AppColors.redGradient,
                     borderRadius: BorderRadius.circular(14),
                   ),
-                  child: const Icon(
+                  child: const FaIcon(
                     FontAwesomeIcons.circleQuestion,
                     color: AppColors.white,
                     size: 24,
@@ -1086,10 +1086,10 @@ class HelpSupportBottomSheet extends StatelessWidget {
                   // Quick Help Section
                   _buildSectionCard(
                     'Quick Help',
-                    FontAwesomeIcons.bolt,
+                    FontAwesomeIcons.bolt.data,
                     [
                       _buildHelpItem(
-                        icon: FontAwesomeIcons.book,
+                        icon: FontAwesomeIcons.book.data,
                         title: 'User Guide',
                         subtitle: 'Learn how to use the app',
                         onTap: () {
@@ -1098,7 +1098,7 @@ class HelpSupportBottomSheet extends StatelessWidget {
                         },
                       ),
                       _buildHelpItem(
-                        icon: FontAwesomeIcons.video,
+                        icon: FontAwesomeIcons.video.data,
                         title: 'Video Tutorials',
                         subtitle: 'Watch step-by-step guides',
                         onTap: () {
@@ -1107,7 +1107,7 @@ class HelpSupportBottomSheet extends StatelessWidget {
                         },
                       ),
                       _buildHelpItem(
-                        icon: FontAwesomeIcons.circleQuestion,
+                        icon: FontAwesomeIcons.circleQuestion.data,
                         title: 'FAQs',
                         subtitle: 'Frequently asked questions',
                         onTap: () {
@@ -1123,10 +1123,10 @@ class HelpSupportBottomSheet extends StatelessWidget {
                   // Contact Support Section
                   _buildSectionCard(
                     'Contact Support',
-                    FontAwesomeIcons.headset,
+                    FontAwesomeIcons.headset.data,
                     [
                       _buildHelpItem(
-                        icon: FontAwesomeIcons.phone,
+                        icon: FontAwesomeIcons.phone.data,
                         title: 'Call Support',
                         subtitle: AppConstants.hotlinePhone,
                         onTap: () {
@@ -1137,7 +1137,7 @@ class HelpSupportBottomSheet extends StatelessWidget {
                         },
                       ),
                       _buildHelpItem(
-                        icon: FontAwesomeIcons.envelope,
+                        icon: FontAwesomeIcons.envelope.data,
                         title: 'Email Support',
                         subtitle: AppConstants.supportEmail,
                         onTap: () {
@@ -1146,7 +1146,7 @@ class HelpSupportBottomSheet extends StatelessWidget {
                         },
                       ),
                       _buildHelpItem(
-                        icon: FontAwesomeIcons.comments,
+                        icon: FontAwesomeIcons.comments.data,
                         title: 'Live Chat',
                         subtitle: 'Chat with our support team',
                         onTap: () {
@@ -1162,10 +1162,10 @@ class HelpSupportBottomSheet extends StatelessWidget {
                   // Report Issue Section
                   _buildSectionCard(
                     'Report an Issue',
-                    FontAwesomeIcons.triangleExclamation,
+                    FontAwesomeIcons.triangleExclamation.data,
                     [
                       _buildHelpItem(
-                        icon: FontAwesomeIcons.bug,
+                        icon: FontAwesomeIcons.bug.data,
                         title: 'Report a Bug',
                         subtitle: 'Help us improve the app',
                         onTap: () {
@@ -1174,7 +1174,7 @@ class HelpSupportBottomSheet extends StatelessWidget {
                         },
                       ),
                       _buildHelpItem(
-                        icon: FontAwesomeIcons.flag,
+                        icon: FontAwesomeIcons.flag.data,
                         title: 'Report a Driver',
                         subtitle: 'Report driver misconduct',
                         onTap: () {
@@ -1184,7 +1184,7 @@ class HelpSupportBottomSheet extends StatelessWidget {
                         },
                       ),
                       _buildHelpItem(
-                        icon: FontAwesomeIcons.fileContract,
+                        icon: FontAwesomeIcons.fileContract.data,
                         title: 'Report Delivery Issue',
                         subtitle: 'Problems with your delivery',
                         onTap: () {
@@ -1237,7 +1237,7 @@ class HelpSupportBottomSheet extends StatelessWidget {
                 child: const Row(
                   mainAxisAlignment: MainAxisAlignment.center,
                   children: [
-                    Icon(FontAwesomeIcons.phoneVolume, size: 20),
+                    FaIcon(FontAwesomeIcons.phoneVolume, size: 20),
                     SizedBox(width: 8),
                     Text(
                       'Emergency Support',
@@ -1426,7 +1426,7 @@ class PrivacyPolicyBottomSheet extends StatelessWidget {
                     gradient: AppColors.redGradient,
                     borderRadius: BorderRadius.circular(14),
                   ),
-                  child: const Icon(
+                  child: const FaIcon(
                     FontAwesomeIcons.shield,
                     color: AppColors.white,
                     size: 24,
@@ -1498,7 +1498,7 @@ class PrivacyPolicyBottomSheet extends StatelessWidget {
                   // Privacy Sections
                   _buildPrivacySection(
                     'Information We Collect',
-                    FontAwesomeIcons.database,
+                    FontAwesomeIcons.database.data,
                     [
                       'Personal identification information (name, phone number, email)',
                       'Vehicle information (type, model, license plate)',
@@ -1512,7 +1512,7 @@ class PrivacyPolicyBottomSheet extends StatelessWidget {
 
                   _buildPrivacySection(
                     'How We Use Your Information',
-                    FontAwesomeIcons.gears,
+                    FontAwesomeIcons.gears.data,
                     [
                       'To provide delivery services',
                       'To process payments and manage earnings',
@@ -1527,7 +1527,7 @@ class PrivacyPolicyBottomSheet extends StatelessWidget {
 
                   _buildPrivacySection(
                     'Information Sharing',
-                    FontAwesomeIcons.shareNodes,
+                    FontAwesomeIcons.shareNodes.data,
                     [
                       'We only share information with customers for delivery purposes',
                       'Payment processors for transaction processing',
@@ -1541,7 +1541,7 @@ class PrivacyPolicyBottomSheet extends StatelessWidget {
 
                   _buildPrivacySection(
                     'Data Security',
-                    FontAwesomeIcons.lock,
+                    FontAwesomeIcons.lock.data,
                     [
                       'Industry-standard encryption for data protection',
                       'Secure servers and regular security audits',
@@ -1555,7 +1555,7 @@ class PrivacyPolicyBottomSheet extends StatelessWidget {
 
                   _buildPrivacySection(
                     'Your Rights',
-                    FontAwesomeIcons.userShield,
+                    FontAwesomeIcons.userShield.data,
                     [
                       'Access to your personal information',
                       'Correction of inaccurate information',
@@ -1569,7 +1569,7 @@ class PrivacyPolicyBottomSheet extends StatelessWidget {
 
                   _buildPrivacySection(
                     'Contact Us',
-                    FontAwesomeIcons.envelope,
+                    FontAwesomeIcons.envelope.data,
                     [
                       'For privacy concerns: ${AppConstants.privacyEmail}',
                       'For data requests: ${AppConstants.dpoEmail}',

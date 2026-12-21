@@ -1052,7 +1052,7 @@ class _BookingSummaryScreenState extends State<BookingSummaryScreen> {
                     child: Column(
                       children: [
                         _PaymentOption(
-                          icon: FontAwesomeIcons.wallet,
+                          icon: FontAwesomeIcons.wallet.data,
                           title: 'Wallet',
                           subtitle: 'Captured immediately upon booking',
                           isSelected: _selectedPaymentMethod == 'Wallet',

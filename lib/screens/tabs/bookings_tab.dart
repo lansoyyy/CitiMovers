@@ -970,7 +970,7 @@ class _BookingCardState extends State<BookingCard> {
                 widget.booking.tipAmount! > 0) ...[
               Row(
                 children: [
-                  const Icon(FontAwesomeIcons.handHoldingDollar,
+                  const FaIcon(FontAwesomeIcons.handHoldingDollar,
                       size: 16, color: AppColors.success),
                   const SizedBox(width: 8),
                   Text('Tip: ₱${widget.booking.tipAmount!.toStringAsFixed(0)}'),
@@ -1438,7 +1438,7 @@ class _BookingCardState extends State<BookingCard> {
                                 Row(
                                   children: [
                                     Icon(
-                                      FontAwesomeIcons.handHoldingDollar,
+                                      FontAwesomeIcons.handHoldingDollar.data,
                                       color: AppColors.success,
                                       size: 14,
                                     ),

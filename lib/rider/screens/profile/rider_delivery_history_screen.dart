@@ -349,7 +349,7 @@ class _RiderDeliveryHistoryScreenState
                     children: [
                       Expanded(
                         child: _StatBox(
-                          icon: FontAwesomeIcons.truck,
+                          icon: FontAwesomeIcons.truck.data,
                           value: '${_filteredDeliveries.length}',
                           label: 'Total',
                           color: AppColors.primaryBlue,
@@ -358,7 +358,7 @@ class _RiderDeliveryHistoryScreenState
                       // const SizedBox(width: 16),
                       // Expanded(
                       //   child: _StatBox(
-                      //     icon: FontAwesomeIcons.pesoSign,
+                      //     icon: FontAwesomeIcons.pesoSign.data,
                       //     value:
                       //         '₱${_filteredDeliveries.fold<double>(0, (sum, item) => sum + item.fare).toStringAsFixed(0)}',
                       //     label: 'Earned',
@@ -368,7 +368,7 @@ class _RiderDeliveryHistoryScreenState
                       const SizedBox(width: 16),
                       Expanded(
                         child: _StatBox(
-                          icon: FontAwesomeIcons.star,
+                          icon: FontAwesomeIcons.star.data,
                           value:
                               '${(_filteredDeliveries.isEmpty ? 0 : _filteredDeliveries.fold<double>(0, (sum, item) => sum + item.rating) / _filteredDeliveries.length).toStringAsFixed(1)}',
                           label: 'Rating',
@@ -1032,7 +1032,7 @@ class _DeliveryHistoryCard extends StatelessWidget {
                       ),
                       child: Row(
                         children: [
-                          const Icon(
+                          const FaIcon(
                             FontAwesomeIcons.handHoldingDollar,
                             color: AppColors.success,
                             size: 16,

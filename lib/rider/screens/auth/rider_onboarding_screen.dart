@@ -34,7 +34,7 @@ class _RiderOnboardingScreenState extends State<RiderOnboardingScreen>
       title: 'Earn Money on Your Schedule',
       description:
           'Drive when you want, where you want. Be your own boss and earn competitive rates for every delivery.',
-      icon: FontAwesomeIcons.pesoSign,
+      icon: FontAwesomeIcons.pesoSign.data,
       color: AppColors.success,
       gradient: const LinearGradient(
         colors: [Color(0xFF66BB6A), Color(0xFF43A047)],

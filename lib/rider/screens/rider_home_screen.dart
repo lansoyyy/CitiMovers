@@ -275,19 +275,19 @@ class _RiderHomeScreenState extends State<RiderHomeScreen>
           ),
           tabs: const [
             Tab(
-              icon: Icon(FontAwesomeIcons.house),
+              icon: FaIcon(FontAwesomeIcons.house),
               text: 'Home',
             ),
             Tab(
-              icon: Icon(FontAwesomeIcons.truck),
+              icon: FaIcon(FontAwesomeIcons.truck),
               text: 'Deliveries',
             ),
             Tab(
-              icon: Icon(FontAwesomeIcons.moneyBill),
+              icon: FaIcon(FontAwesomeIcons.moneyBill),
               text: 'Earnings',
             ),
             Tab(
-              icon: Icon(FontAwesomeIcons.user),
+              icon: FaIcon(FontAwesomeIcons.user),
               text: 'Profile',
             ),
           ],

@@ -236,13 +236,13 @@ class _PaymentMethodCard extends StatelessWidget {
   IconData _getIcon() {
     switch (method.type) {
       case 'bank':
-        return FontAwesomeIcons.buildingColumns;
+        return FontAwesomeIcons.buildingColumns.data;
       case 'gcash':
-        return FontAwesomeIcons.mobileScreen;
+        return FontAwesomeIcons.mobileScreen.data;
       case 'paymaya':
-        return FontAwesomeIcons.mobileScreen;
+        return FontAwesomeIcons.mobileScreen.data;
       default:
-        return FontAwesomeIcons.wallet;
+        return FontAwesomeIcons.wallet.data;
     }
   }
 
@@ -516,7 +516,7 @@ class _AddPaymentMethodSheetState extends State<_AddPaymentMethodSheet> {
                 children: [
                   Expanded(
                     child: _PaymentTypeChip(
-                      icon: FontAwesomeIcons.buildingColumns,
+                      icon: FontAwesomeIcons.buildingColumns.data,
                       label: 'Bank',
                       isSelected: _selectedType == 'bank',
                       onTap: () => setState(() => _selectedType = 'bank'),
@@ -525,7 +525,7 @@ class _AddPaymentMethodSheetState extends State<_AddPaymentMethodSheet> {
                   const SizedBox(width: 12),
                   Expanded(
                     child: _PaymentTypeChip(
-                      icon: FontAwesomeIcons.mobileScreen,
+                      icon: FontAwesomeIcons.mobileScreen.data,
                       label: 'GCash',
                       isSelected: _selectedType == 'gcash',
                       onTap: () => setState(() => _selectedType = 'gcash'),
@@ -534,7 +534,7 @@ class _AddPaymentMethodSheetState extends State<_AddPaymentMethodSheet> {
                   const SizedBox(width: 12),
                   Expanded(
                     child: _PaymentTypeChip(
-                      icon: FontAwesomeIcons.mobileScreen,
+                      icon: FontAwesomeIcons.mobileScreen.data,
                       label: 'PayMaya',
                       isSelected: _selectedType == 'paymaya',
                       onTap: () => setState(() => _selectedType = 'paymaya'),

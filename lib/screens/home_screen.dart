@@ -239,15 +239,15 @@ class _HomeScreenState extends State<HomeScreen>
         ),
         tabs: const [
           Tab(
-            icon: Icon(FontAwesomeIcons.house),
+            icon: FaIcon(FontAwesomeIcons.house),
             text: 'Home',
           ),
           Tab(
-            icon: Icon(FontAwesomeIcons.rectangleList),
+            icon: FaIcon(FontAwesomeIcons.rectangleList),
             text: 'Bookings',
           ),
           Tab(
-            icon: Icon(FontAwesomeIcons.user),
+            icon: FaIcon(FontAwesomeIcons.user),
             text: 'Profile',
           ),
         ],

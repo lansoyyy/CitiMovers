@@ -390,7 +390,7 @@ class _RiderHomeTabState extends State<RiderHomeTab> {
                       children: [
                         Expanded(
                           child: _StatCard(
-                            icon: FontAwesomeIcons.truck,
+                            icon: FontAwesomeIcons.truck.data,
                             title: 'Deliveries',
                             value: '$_todayDeliveries',
                             color: AppColors.primaryBlue,
@@ -399,7 +399,7 @@ class _RiderHomeTabState extends State<RiderHomeTab> {
                         // const SizedBox(width: 16),
                         // Expanded(
                         //   child: _StatCard(
-                        //     icon: FontAwesomeIcons.pesoSign,
+                        //     icon: FontAwesomeIcons.pesoSign.data,
                         //     title: 'Earnings',
                         //     value: 'P${_todayEarnings.toStringAsFixed(0)}',
                         //     color: AppColors.success,

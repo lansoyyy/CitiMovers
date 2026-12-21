@@ -1,4 +1,4 @@
-name: citimovers
+﻿name: citimovers
 description: "A new Flutter project."
 # The following line prevents the package from being accidentally published to
 # pub.dev using `flutter pub publish`. This is preferred for private packages.
@@ -46,7 +46,7 @@ dependencies:
   google_places_flutter: ^2.0.9
   http: ^1.1.0
   crypto: ^3.0.3
-  font_awesome_flutter:
+  font_awesome_flutter: ^11.0.0
   image_picker: ^1.0.4
   flutter_image_compress: ^2.3.0
   path_provider: ^2.1.2
